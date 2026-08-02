@@ -1,0 +1,15 @@
+CV Inventory Mobile Lite v0.1.3 — Offline Reliability Hotfix
+
+Fixed
+- Installed Android app could show the browser offline page when Wi-Fi was turned off.
+- Service worker now activates immediately and controls the app after the first online load.
+- All navigation requests now fall back to the cached app screen.
+- Old caches are cleared when this update activates.
+
+Added
+- Settings now shows an Offline ready message after the app files are cached.
+
+Important
+- After uploading this update, open Mobile Lite while connected to Wi-Fi.
+- Wait until Settings says Offline ready.
+- Close the app completely, then test again with Wi-Fi off.

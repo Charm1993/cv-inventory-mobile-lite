@@ -1,0 +1,41 @@
+CV Inventory Mobile Lite v0.1.2 — GitHub Pages Setup
+
+UPLOAD ONLY THE APP FILES IN THIS FOLDER.
+Do not upload inventory snapshot JSON files, exported mobile order JSON files, or tablet backup JSON files.
+
+1. Sign in to GitHub and create a new PUBLIC repository named:
+   cv-inventory-mobile-lite
+
+2. Do not add a README, .gitignore, or license during repository creation.
+
+3. Open the repository and choose Add file > Upload files.
+
+4. Upload every file in this folder, including the hidden .nojekyll file.
+   The files must be at the repository root, not inside another folder.
+
+5. Commit the files.
+
+6. Open Settings > Pages.
+
+7. Under Build and deployment:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: /(root)
+   Save.
+
+8. After GitHub publishes it, the address will normally be:
+   https://YOUR-USERNAME.github.io/cv-inventory-mobile-lite/
+
+9. On the Android tablet, open that address in Chrome.
+
+10. Tap Install CV Mobile. If that button is not displayed, use Chrome's three-dot menu and choose Install app or Add to Home screen.
+
+11. Open CV Mobile from the tablet home screen and import a fresh inventory snapshot.
+
+DATA PRIVACY
+The public repository contains only the app code, logo, and styling. Inventory snapshots and orders are kept in the tablet browser's local storage and are not uploaded to GitHub by the app.
+
+
+UPDATING TO v0.1.3
+Upload all files from the v0.1.3 GitHub Pages update and replace the existing files.
+Then open the app online once and wait for Offline ready in Settings.
